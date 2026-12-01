@@ -1,0 +1,6 @@
+{
+  "name": "RESQGRID AI",
+  "description": "Agentic AI-powered disaster assessment and geographically grounded rescue decision intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

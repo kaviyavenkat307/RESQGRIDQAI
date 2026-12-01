@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "name": "valverde_demo_flood_grid",
+  "metadata": {
+    "scenario_id": "demo-valverde-flood-2026",
+    "label": "DEMONSTRATION FLOOD SCENARIO — Fictional Coordinates for Hackathon Prototype",
+    "crs": "EPSG:4326"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_code": "C2",
+        "priority_category": "Critical",
+        "water_depth_m": 2.15,
+        "affected_population": 1140,
+        "road_accessibility": "Impassable"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-81.592, 28.415], [-81.584, 28.415], [-81.584, 28.407], [-81.592, 28.407], [-81.592, 28.415]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_code": "B2",
+        "priority_category": "Critical",
+        "water_depth_m": 1.80,
+        "affected_population": 920,
+        "road_accessibility": "Impassable"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-81.592, 28.423], [-81.584, 28.423], [-81.584, 28.415], [-81.592, 28.415], [-81.592, 28.423]]]
+      }
+    }
+  ]
+}
